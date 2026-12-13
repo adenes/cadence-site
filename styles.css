@@ -1,0 +1,225 @@
+:root {
+  --bg: #090c12;
+  --surface: #101520;
+  --surface-elevated: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #f3f6fc;
+  --text-secondary: #9aa6be;
+  --text-muted: #6c7891;
+  --accent: #ff5e1f;
+  --accent-soft: rgba(255, 94, 31, 0.14);
+  --accent-cool: #38bdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at 18% 0%, rgba(255, 94, 31, 0.16), transparent 45%),
+              radial-gradient(circle at 85% 12%, rgba(56, 189, 248, 0.12), transparent 40%),
+              var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: #ff7b47;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 36px 20px 64px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.brand-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff5e1f, #f43f5e);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(255, 94, 31, 0.35);
+}
+
+.brand-dot svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  font-size: 0.94rem;
+}
+
+nav a {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+nav a.active,
+nav a:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  margin: 0 0 10px;
+}
+
+h2 {
+  font-size: 1.18rem;
+  letter-spacing: -0.01em;
+  margin: 28px 0 10px;
+  color: var(--text);
+}
+
+p {
+  margin: 0 0 14px;
+  color: var(--text-secondary);
+}
+
+ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  color: var(--text-secondary);
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 1.04rem;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.meta {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+}
+
+.card h3 {
+  font-size: 1.02rem;
+  margin: 0 0 6px;
+  color: var(--text);
+}
+
+.card p:last-child,
+.card ul:last-child {
+  margin-bottom: 0;
+}
+
+.pill {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ff8b5e;
+  background: var(--accent-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.cta-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff5e1f, #f43f5e);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 11px 18px;
+  border-radius: 12px;
+  margin-top: 6px;
+  box-shadow: 0 8px 24px rgba(255, 94, 31, 0.3);
+}
+
+.cta-button:hover {
+  text-decoration: none;
+  filter: brightness(1.06);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 20px 0 24px;
+}
+
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+footer .links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
