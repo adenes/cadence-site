@@ -26,23 +26,29 @@
 
     <span class="pill">Legal</span>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective Date: December 13, 2026 &middot; App: Cadence: Interval Timer (iOS)</p>
+    <p class="meta">Effective Date: December 18, 2026 &middot; App: Cadence: Interval Timer (iOS)</p>
 
     <div class="card">
       <h3>Summary</h3>
       <p>
-        Cadence does not collect, store, track, or sell your personal data. No account is required, no analytics or advertising SDKs are included, and all of your workout sessions remain privately on your device.
+        Cadence does not collect, store, track, or sell your personal data. No Cadence account is required, no analytics or advertising SDKs are included, and we never have access to your workouts. Your data stays privately on your device and, if you leave iCloud Sync enabled, syncs exclusively through your personal Apple iCloud account.
       </p>
     </div>
 
     <h2>1. Information We Collect</h2>
     <p>
-      <strong>We do not collect any personal information or usage data.</strong> Cadence operates completely offline on your device and does not transmit workout configurations, usage telemetry, crash logs, or device identifiers to our servers or to third-party analytics or advertising services.
+      <strong>We do not collect any personal information or usage data.</strong> Cadence operates without developer-hosted servers and does not transmit workout configurations, usage telemetry, crash logs, or device identifiers to us or to third-party analytics or advertising services.
     </p>
 
-    <h2>2. Local Data Storage</h2>
+    <h2>2. Local Storage &amp; iCloud Sync</h2>
     <p>
-      Your saved workout sessions, folders, exercise titles, and audio preferences are stored locally on your iPhone using Apple&rsquo;s standard on-device storage (<code>UserDefaults</code>). This data never leaves your device unless you explicitly choose to export it as a JSON file or copy it to your clipboard using the JSON Export feature.
+      Your saved workout sessions, folders, exercise titles, and audio preferences are stored locally on your iPhone using Apple&rsquo;s standard on-device storage (<code>UserDefaults</code>).
+    </p>
+    <p>
+      When <strong>iCloud Sync</strong> is enabled (on by default when your device is signed into iCloud), Cadence stores your saved sessions, folders, and audio preferences in your private Apple <strong>iCloud Key-Value Storage</strong> (<code>NSUbiquitousKeyValueStore</code>) so your workouts stay backed up and synced across your Apple devices. Active Setup timer drafts and UI fold states remain device-local. This iCloud data is encrypted and managed by Apple under your Apple Account &mdash; Cadence developers cannot access, read, or recover it. You can pause or disable iCloud Sync anytime under <strong>Settings &rarr; iCloud Sync</strong> in the app, or disable iCloud access for Cadence in iOS Settings. For details on how Apple handles iCloud data, please see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>.
+    </p>
+    <p>
+      Your workout data never leaves your device or personal iCloud container unless you explicitly export it as a JSON file or copy it to your clipboard using the JSON Export feature.
     </p>
 
     <h2>3. In-App Purchases &amp; Subscriptions</h2>
