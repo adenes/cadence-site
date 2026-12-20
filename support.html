@@ -2,96 +2,204 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Cadence: Interval Timer</title>
-  <meta name="description" content="Help, FAQs, and contact information for Cadence: Interval Timer for iOS.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Support &amp; FAQ — Cadence: Workout &amp; EMOM Timer</title>
+  <meta name="description" content="Get help with Cadence for iOS: audio mixing with Spotify and Apple Music, folder playback, JSON import/export, iCloud Sync, Live Activities, and Pro purchases.">
   <meta name="apple-itunes-app" content="app-id=6846671924">
+  <meta name="theme-color" content="#0A0B0E">
   <link rel="canonical" href="https://cadence.notchworks.app/support.html">
+
+  <!-- Redirect legacy GitHub Pages URL to custom domain -->
+  <script>
+    if (window.location.hostname === "adenes.github.io") {
+      var rest = window.location.pathname.replace(/^\/cadence-site\/?/, "");
+      window.location.replace("https://cadence.notchworks.app/" + rest + window.location.search + window.location.hash);
+    }
+  </script>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cadence">
+  <meta property="og:url" content="https://cadence.notchworks.app/support.html">
+  <meta property="og:title" content="Support &amp; FAQ — Cadence: Workout &amp; EMOM Timer">
+  <meta property="og:description" content="Troubleshooting, FAQs, and direct email support for Cadence on iOS.">
+  <meta property="og:image" content="https://cadence.notchworks.app/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Support &amp; FAQ — Cadence: Workout &amp; EMOM Timer">
+  <meta name="twitter:description" content="Troubleshooting, FAQs, and direct email support for Cadence on iOS.">
+  <meta name="twitter:image" content="https://cadence.notchworks.app/assets/og-image.jpg">
+
   <link rel="icon" type="image/png" href="app-icon.png">
   <link rel="apple-touch-icon" href="app-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <header>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-icon" src="app-icon.png" alt="" width="30" height="30" aria-hidden="true">
-        Cadence
+        <img class="brand-icon" src="app-icon.png" alt="Cadence app icon" width="32" height="32">
+        <span>Cadence</span>
       </a>
-      <nav>
-        <a href="index.html">Overview</a>
-        <a href="support.html" class="active">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
-      </nav>
-    </header>
-
-    <span class="pill">Help &amp; Contact</span>
-    <h1>Cadence Support</h1>
-    <p class="subtitle">
-      Need help with Cadence, have a feature request, or want to report a bug? We&rsquo;re happy to help.
-    </p>
-
-    <div class="card">
-      <h2>Contact Support</h2>
-      <p>
-        Email us anytime at <a href="mailto:support@notchworks.app">support@notchworks.app</a>. Please include your iOS version and a brief description of your question so we can help quickly.
-      </p>
-      <a class="cta-button" href="mailto:support@notchworks.app?subject=Cadence%20App%20Support">Email Support</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#pro">Pro</a>
+          <a href="support.html" aria-current="page">Support</a>
+        </nav>
+        <a class="nav-cta" href="https://apps.apple.com/us/app/cadence-workout-timer/id6846671924" target="_blank" rel="noopener">Download</a>
+      </div>
     </div>
+  </header>
 
-    <h2>Frequently Asked Questions</h2>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container container--prose">
+        <span class="eyebrow">Help &amp; Contact</span>
+        <h1>Cadence Support</h1>
+        <p class="page-hero__subtitle">
+          Answers to common questions about audio mixing, folder queues, JSON backup, iCloud Sync, and Cadence Pro.
+        </p>
+      </div>
+    </section>
 
-    <div class="card">
-      <h3>How do I restore my Cadence Pro purchase?</h3>
-      <p>
-        Open Cadence, tap the <strong>Cadence Pro</strong> banner at the top of the Setup screen, and tap <strong>Restore Purchases</strong> at the bottom of the screen. Make sure you are signed into the same Apple Account used for the original purchase.
-      </p>
+    <div class="container container--prose prose-stack">
+      <section class="prose-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact Support</h2>
+        <p>
+          Need a hand, spotted a bug, or have a feature request? Email us directly at
+          <a href="mailto:support@notchworks.app">support@notchworks.app</a>. Include your iOS version and a brief description so we can help quickly.
+        </p>
+        <a class="btn-primary-ember" id="email-support-cta" href="mailto:support@notchworks.app?subject=Cadence%20App%20Support">
+          Email Support
+        </a>
+      </section>
+
+      <h2 class="faq-heading" id="faq-heading">Frequently Asked Questions</h2>
+
+      <div class="faq-list" aria-labelledby="faq-heading">
+        <details class="faq-item" id="faq-audio" open>
+          <summary>
+            <span>How does Cadence mix audio with Spotify / Apple Music?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Cadence configures iOS audio playback to mix alongside other apps instead of interrupting them. Its harmonic cues briefly layer over Spotify, Apple Music, or podcasts without pausing your track or locking out playback controls.
+            </p>
+            <p>
+              During an active workout, Cadence also keeps its audio session ready in the background so transition cues and 3-2-1 countdown ticks fire on time even when your screen is locked. Switch between <strong>Pulse</strong>, <strong>Bell</strong>, and <strong>Minimal</strong> styles—or toggle cues off entirely—under <strong>Settings</strong>.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" id="faq-folders">
+          <summary>
+            <span>How do I play multiple workouts back-to-back?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              With <strong>Cadence Pro</strong>, open the <strong>Sessions</strong> tab and tap <strong>New Folder</strong> to group related workouts—like a warmup, main kettlebell block, and core finisher—in the order you want to run them.
+            </p>
+            <p>
+              Tap the orange <strong>Play</strong> button on the folder header to queue and play every session inside that folder back-to-back without touching your phone between blocks.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" id="faq-json">
+          <summary>
+            <span>How do I share or back up workouts with JSON?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              With <strong>Cadence Pro</strong>, open the <strong>Sessions</strong> tab and tap <strong>Import / Export</strong>.
+            </p>
+            <p>
+              In <strong>Export JSON</strong>, select specific folders or sessions (or tap <strong>All</strong>), then choose <strong>Save .json</strong> to store a file in Files or iCloud Drive, or <strong>Copy JSON</strong> to paste into a message. In <strong>Import JSON</strong>, tap <strong>Choose .json File</strong> or paste copied JSON to preview and import sessions in one tap.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" id="faq-icloud">
+          <summary>
+            <span>How does iCloud Sync work?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              iCloud Sync is included for both Free and Cadence Pro users. When enabled, it automatically backs up and syncs your saved sessions, folders, and audio preferences across your Apple devices via your private Apple iCloud account.
+            </p>
+            <p>
+              Active Setup timer drafts stay local to each device so editing on one device never interrupts another. You can check sync status, tap <strong>Sync Now</strong>, or pause syncing anytime under <strong>Settings &rarr; iCloud Sync</strong>.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" id="faq-restore">
+          <summary>
+            <span>How do I restore my Pro purchase or switch to Lifetime?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              To restore a previous purchase, open Cadence, tap the <strong>Cadence Pro</strong> banner on the Timer setup screen, and tap <strong>Restore Purchases</strong> at the bottom. Make sure you are signed into the same Apple Account used for the original purchase.
+            </p>
+            <p>
+              To manage or cancel a Monthly or Annual subscription (or a 7-day free trial), open iOS <strong>Settings &rarr; Apple Account &rarr; Subscriptions &rarr; Cadence</strong>, or tap <strong>Manage Subscription</strong> inside the Cadence Pro screen. If you purchase the one-time <strong>Lifetime</strong> unlock after having a recurring subscription, remember to cancel the recurring plan in Apple Subscriptions so it does not renew.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" id="faq-live-activities">
+          <summary>
+            <span>How do I enable Lock Screen &amp; Dynamic Island Live Activities?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Live Activities are included with Cadence Pro on iOS 17+. If a Live Activity doesn&rsquo;t appear when you start a workout, open iOS <strong>Settings &rarr; Apps &rarr; Cadence &rarr; Live Activities</strong> and verify that Live Activities are turned on.
+            </p>
+          </div>
+        </details>
+      </div>
     </div>
+  </main>
 
-    <div class="card">
-      <h3>How do I manage or cancel my subscription or 7-day free trial?</h3>
-      <p>
-        Subscriptions are managed directly by Apple. Open the iOS <strong>Settings</strong> app &rarr; tap your <strong>Apple Account</strong> name &rarr; <strong>Subscriptions</strong> &rarr; select <strong>Cadence</strong>. You can also tap <strong>Manage Subscription</strong> inside the Cadence Pro screen in the app.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>How do I enable Lock Screen &amp; Dynamic Island Live Activities?</h3>
-      <p>
-        Live Activities are available with Cadence Pro on iOS 17+. If a Live Activity doesn&rsquo;t appear when you start a workout, check iOS <strong>Settings &rarr; Apps &rarr; Cadence &rarr; Live Activities</strong> and ensure Live Activities are enabled.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Will Cadence pause my music or podcasts?</h3>
-      <p>
-        No. Cadence mixes its interval transition and 3-2-1 countdown audio cues cleanly alongside Spotify, Apple Music, and podcasts, and continues playing cues even when your screen is locked. You can customize the cue style or toggle audio cues anytime under the <strong>Settings</strong> tab.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>How does iCloud Sync work?</h3>
-      <p>
-        iCloud Sync is included for both Free and Cadence Pro users. It automatically keeps your saved workout sessions, folders, and audio preferences backed up and in sync across your Apple devices via your private iCloud account, while keeping your active Setup timer draft local to each device. You can view sync status, trigger <strong>Sync Now</strong>, or pause syncing anytime under the <strong>Settings &rarr; iCloud Sync</strong> section.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>How do I share or manually export my workouts?</h3>
-      <p>
-        While iCloud Sync backs up your personal library automatically, Cadence Pro lets you open your <strong>Sessions</strong> library and use <strong>Import / Export</strong> to save selected or all workouts to a <code>.json</code> file in Files or copy the JSON to share with clients and training partners.
-      </p>
-    </div>
-
-    <footer>
-      <span>&copy; 2026 Cadence</span>
-      <div class="links">
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="app-icon.png" alt="" width="24" height="24" aria-hidden="true">
+        <span>&copy; 2026 Cadence</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
         <a href="https://apps.apple.com/us/app/cadence-workout-timer/id6846671924" target="_blank" rel="noopener">App Store</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
-      </div>
-    </footer>
-  </div>
+        <a href="terms.html">Terms of Use (EULA)</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
